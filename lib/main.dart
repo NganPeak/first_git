@@ -56,7 +56,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
           mainAxisAlignment: .center,
           children: [
-            const Text('Button...'),
+            const Text('Add Button by ++'),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
